@@ -602,6 +602,38 @@ svg.cover-art text.art-w { font-size: 26px; font-weight: 900; fill: #ffffff; str
   </div>
   <p class="why">반대한 사람에게 위험을 증명하라고 하지 않고 이유를 물었다. 엘렌 이후 NASA처럼 안전함을 증명하는 쪽으로 책임이 옮겨 갔다.</p>
 </div>
+
+<div class="card">
+  <h3 id="scenario-10e">시나리오 E. PR이 몇 배로 늘었을 때 코드리뷰 (최고의 실천의 함정, 점수판, 결정자와 평가자 분리) <a class="anchor" href="#scenario-10e" aria-label="이 시나리오 링크">#</a></h3>
+  <p class="src"><span class="src-tag">책 사례</span><b>최고의 실천의 함정, 다시 생각하기 점수판, 은행 연구, 아마존 6쪽 메모</b> <a href="#ch10-6">→ 6번</a> <a href="#ch10-7">→ 7번</a> <a href="#ch10-8">→ 8번</a><br>"최고의 실천"도 선포하면 굳는다. 실험의 적기는 결정이 덜 중대하고 되돌릴 수 있을 때다. 처음 결정한 사람과 평가하는 사람을 나눠야 다시 생각한다. 중요하고 되돌릴 수 없는 결정은 코드가 아니라 메모로 과정을 평가한다. AI로 PR이 폭증한 팀의 리뷰 회의로 옮겼다.</p>
+  <p class="src"><span class="src-tag">요즘 사례 · 책 밖</span><b>그록 봇 팀의 월간 PR 4,000건</b> <a href="https://www.tokenpost.kr/news/ai/438505">TokenPost</a><br>그록 봇 팀은 첫 코드를 쓴 지 7주 만에 제품을 공개했고, 월간 PR이 2,000건대에서 4,000건을 넘었다. 핵심팀의 로만 우가르테는 "무엇을 제품 로드맵에 넣고 좋은 결과를 어떻게 판단할지에 대한 팀의 합의가 병목"이라고 말했다. 기사는 PR 수가 출시된 기능 수가 아니라고 덧붙인다(TokenPost 2026년 11월 15일, YC 라이트콘 팟캐스트 바탕).</p>
+  <p class="note">상황: 코딩 에이전트 도입 뒤 팀의 PR이 몇 배로 늘었다. 세 가지 상황으로 나눈다.</p>
+  <div class="two">
+    <div class="panel bad"><p class="label">흔한 흐름</p>
+      <div class="dialog"><div class="line"><span class="who">시니어</span><span>PR이 늘었으면 리뷰를 더 꼼꼼히 해야지. 전부 두 명 승인이야.</span></div></div>
+      <p class="verdict bad">리뷰 대기가 쌓이고, 리뷰어는 지쳐서 승인 버튼만 누른다.</p>
+    </div>
+    <div class="panel ok"><p class="label">책 방식 <span class="note">상황을 골라 보세요</span></p>
+      <div class="chipset"><div class="chip-row"><span class="chip-group">어떤 상황인가</span><div class="chips" role="group" aria-label="어떤 상황인가"><button class="chip" type="button" data-v="queue" aria-pressed="true">리뷰 대기열이 쌓일 때</button><button class="chip" type="button" data-v="self" aria-pressed="false">AI가 짜고 같은 AI가 리뷰할 때</button><button class="chip" type="button" data-v="direction" aria-pressed="false">코드보다 방향이 막힐 때</button></div></div></div>
+      <div class="variant" data-v="queue">
+        <p class="note">상황: "모든 PR은 사람 두 명 승인" 규칙 때문에 리뷰 대기가 평균 이틀이다. 규칙을 만든 시니어와 테크 리드가 이야기한다.</p>
+        <div class="dialog"><div class="line"><span class="who">시니어</span><span>규칙 완화는 안 돼. 두 명 승인은 우리 팀이 장애를 줄인 최고의 방법이었어.</span></div><div class="line"><span class="who">테크 리드</span><span><span class="tech">배우는 질문</span>그 규칙을 만들 때 어떤 장애를 막으려고 했는지 배우고 싶어요.</span></div><div class="line"><span class="who">시니어</span><span>왜, 이제 와서 쓸모없다는 거야?</span></div><div class="line"><span class="who">테크 리드</span><span><span class="tech">반영</span>규칙을 건드리면 그때 장애가 다시 날까 봐 걱정되시는 거죠.</span></div><div class="line"><span class="who">시니어</span><span>결제 테이블 마이그레이션 하나로 정산이 사흘 꼬였어. 한 명만 본 거였고.</span></div><div class="line"><span class="who">테크 리드</span><span><span class="tech">점수판</span>지금 쌓인 PR 중에 그 마이그레이션처럼 되돌릴 수 없는 건 몇 개쯤일까요?</span></div><div class="line"><span class="who">시니어</span><span>…열에 하나? 나머진 플래그 끄면 되는 거지.</span></div><div class="line"><span class="who">테크 리드</span><span><span class="tech">요약</span>되돌릴 수 없는 열에 하나는 두 명이 깊게 보고, 나머지는 자동 검사 뒤 머지하고 주 1회 같이 돌아보자는 거죠. 그 선은 선배가 정해 주시면 좋겠어요.</span></div><div class="line"><span class="who">시니어</span><span>선은 내가 정할게. 한 달 해 보고 장애 나면 원래대로야.</span></div></div>
+        <p class="key"><b>이 상황의 열쇠</b>"최고의 실천"도 굳으면 함정이다. 되돌릴 수 있는 PR은 실험 칸으로 보내 사후 점검하고, 되돌릴 수 없는 PR만 깊게 본다. <a class="anchor" href="#scenario-10e-queue" aria-label="이 상황 링크">#</a></p>
+      </div>
+      <div class="variant" data-v="self" hidden>
+        <p class="note">상황: 개발자가 코딩 에이전트로 만든 PR을 같은 에이전트의 리뷰 기능으로 통과시키고 머지하려 한다. 테크 리드와 대화.</p>
+        <div class="dialog"><div class="line"><span class="who">개발자</span><span>AI 리뷰 통과했으니까 머지할게요.</span></div><div class="line"><span class="who">테크 리드</span><span><span class="tech">어떻게 아는가</span>통과했다는 게 무엇을 확인해 준 건지 궁금해요.</span></div><div class="line"><span class="who">개발자</span><span>리드님은 AI 못 믿으시잖아요.</span></div><div class="line"><span class="who">테크 리드</span><span><span class="tech">반영</span>또 'AI 못 믿는다'로 막힐까 봐 답답하시죠.</span></div><div class="line"><span class="who">개발자</span><span>사람도 놓치는 건 놓치잖아요. …근데 같은 에이전트한테 짜고 보라고 한 건 맞아요.</span></div><div class="line"><span class="who">테크 리드</span><span><span class="tech">진짜 궁금함</span>짠 쪽이랑 보는 쪽이 같으면 뭐가 걸릴까요?</span></div><div class="line"><span class="who">개발자</span><span>자기가 세운 가정을 그대로 믿겠죠. 경계값 같은 거요.</span></div><div class="line"><span class="who">테크 리드</span><span><span class="tech">요약</span>같은 쪽이 짜고 보면 같은 가정을 믿는다는 거죠. 보는 쪽을 다른 모델이나 다른 사람으로 바꿔 볼까요?</span></div><div class="line"><span class="who">개발자</span><span>리뷰 봇만 다른 모델로 돌려 볼게요. 사람 리뷰까지 붙이자는 건 아니죠?</span></div></div>
+        <p class="key"><b>이 상황의 열쇠</b>처음 결정한 사람과 평가하는 사람을 나눌 때 다시 생각하기가 일어난다(은행 연구). 사람이든 AI든 짠 쪽과 보는 쪽을 분리한다. <a class="anchor" href="#scenario-10e-self" aria-label="이 상황 링크">#</a></p>
+      </div>
+      <div class="variant" data-v="direction" hidden>
+        <p class="note">상황: PR은 두 배가 됐는데 출시된 기능은 그대로다. 각자 에이전트로 만든 기능 PR이 서로 충돌한다. PO와 테크 리드 대화.</p>
+        <div class="dialog"><div class="line"><span class="who">PO</span><span>PR이 이렇게 많은데 왜 출시가 안 돼요? 리뷰가 느린 거 아니에요?</span></div><div class="line"><span class="who">테크 리드</span><span><span class="tech">진짜 궁금함</span>지난달 머지 못 한 PR들이 왜 멈췄는지 같이 볼까요?</span></div><div class="line"><span class="who">PO</span><span>개발팀이 또 리뷰 탓하려는 거죠.</span></div><div class="line"><span class="who">테크 리드</span><span><span class="tech">반영</span>숫자는 늘었는데 손에 잡히는 게 없어서 답답하시죠.</span></div><div class="line"><span class="who">PO</span><span>위에서는 AI 썼는데 왜 그대로냐고 물어요.</span></div><div class="line"><span class="who">테크 리드</span><span><span class="tech">진짜 궁금함</span>멈춘 PR 열 개 중에 '이 기능을 넣을지'가 안 정해져서 멈춘 건 몇 개쯤일까요?</span></div><div class="line"><span class="who">PO</span><span>…절반은 그렇겠네요. 같은 화면을 세 명이 다르게 만들었으니까.</span></div><div class="line"><span class="who">테크 리드</span><span><span class="tech">요약, 메모 리뷰</span>코드보다 뭘 넣을지 합의가 막혀 있다는 거죠. 큰 기능은 코드 전에 짧은 메모로 문제와 판단 기준부터 리뷰하면 어떨까요?</span></div><div class="line"><span class="who">PO</span><span>메모는 제가 써 볼게요. 대신 메모 리뷰는 하루 안에 끝내 주세요.</span></div></div>
+        <p class="key"><b>이 상황의 열쇠</b>코드가 싸지면 병목은 "무엇을 왜 만들지"로 옮겨 간다(그록 봇 팀). 리뷰도 코드 줄이 아니라 결정 과정으로 옮긴다(아마존 메모, 과정 책임성). <a class="anchor" href="#scenario-10e-direction" aria-label="이 상황 링크">#</a></p>
+      </div>
+    </div>
+  </div>
+  <p class="why">정답은 하나가 아니다. 되돌릴 수 있는 PR은 리뷰를 줄이고, 짠 쪽이 스스로 보는 PR은 보는 쪽을 바꾸고, 방향이 막힌 PR은 리뷰를 코드 앞 단계로 옮긴다. 셋 다 "리뷰를 몇 명이 하나"가 아니라 "어떤 과정을 누가 평가하나"를 다시 생각한 것이고, 기준은 상대가 정했다.</p>
+</div>
 </section>
 
 <!-- ======================= 11장 ======================= -->
